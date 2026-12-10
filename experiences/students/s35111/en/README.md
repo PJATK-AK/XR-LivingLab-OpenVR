@@ -3,7 +3,7 @@
 # One Minute with an Artwork
 
 ## Authorship and citation
-- Authors: [name or pseudonym]
+- Authors: Antoni Kucharczyk
 - Year: 2026
 - Project title: One Minute with an Artwork (Jedna minuta z dziełem)
 - Original project URL: [link to your fork / branch]
@@ -45,11 +45,9 @@ Planned (session 3): a full ~5-minute sequence – instructions, orientation, th
 ## Installation, Vizard version and dependencies
 WorldViz Vizard 8.3.1, Windows. Open `main.py`, press F5, choose Desktop or VR (OpenXR). Place the painting at `assets/obraz.jpg`; if missing, a placeholder panel is shown.
 
-## EDA and HRV hypothesis
-To be developed in later sessions (initially: lower EDA and higher HRV during the exercise compared with the instruction period).
 
 ## Tests and hardware
-- Desktop: NOT TESTED
+- Desktop: PASSED
 - VR: NOT TESTED
 - BIOPAC: NOT TESTED
 

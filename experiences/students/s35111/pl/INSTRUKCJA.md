@@ -3,7 +3,7 @@
 # Jedna minuta z dziełem
 
 ## Autorstwo i cytowanie
-- Autorzy: [imię i nazwisko lub pseudonim]
+- Autorzy: Antoni Kucharczyk
 - Rok powstania: 2026
 - Tytuł projektu: Jedna minuta z dziełem
 - Adres oryginalnego projektu: [link do Twojego forka / gałęzi]
@@ -45,11 +45,9 @@ Planowane (zajęcia 3): pełna ok. 5-minutowa sekwencja – instrukcja, orientac
 ## Instalacja, wersja Vizarda i zależności
 WorldViz Vizard 8.3.1, Windows. Otwórz `main.py`, naciśnij F5, wybierz Desktop lub VR (OpenXR). Obraz należy umieścić jako `assets/obraz.jpg`; jeśli go brak, wyświetla się zastępczy panel.
 
-## Hipoteza dotycząca EDA i HRV
-Do opracowania na kolejnych zajęciach (wstępnie: spadek EDA i wzrost HRV w trakcie ćwiczenia względem okresu instrukcji).
 
 ## Testy i sprzęt
-- Desktop: NIE TESTOWANO
+- Desktop: ZALICZONE
 - VR: NIE TESTOWANO
 - BIOPAC: NIE TESTOWANO
 
